@@ -22,3 +22,11 @@ Pre-dev health checks for Node/Next.js projects — catches placeholder env valu
 ## Handoff protocol
 
 If `HANDOFF.md` exists at the repo root: read it before anything else, treat its "Done when" as acceptance criteria and "Non-goals" as hard boundaries, run its Verify steps, and delete the file in the final commit. Format and full rules: `.claude/skills/pr-handoff/SKILL.md`.
+
+## Goal tracking (all sessions)
+- First action in any session: write the goal and "Done when" in one line each. Freeze that wording.
+- End every handoff and every major message with:
+  GOAL: <frozen> | STEP n of 4 (Plan, Build, Ship, Goal confirmed) | NEXT: <one action>
+- If the work departs from the goal, add DRIFT: what changed and why, and ask before continuing a side quest longer than one PR.
+- Merged or deployed is step 3. Step 4 needs evidence: live URL check, real transaction, or measured number.
+- Final handoff includes one line: BOARD UPDATE: <workstream> | step n | next action | evidence if any.
